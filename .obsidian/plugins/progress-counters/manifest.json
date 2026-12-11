@@ -1,0 +1,9 @@
+{
+  "id": "progress-counters",
+  "name": "Progress Counters",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Interactive progress counter cards inside notes.",
+  "author": "Custom",
+  "isDesktopOnly": false
+}

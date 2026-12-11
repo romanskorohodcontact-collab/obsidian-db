@@ -1,0 +1,2 @@
+1. https://www.figma.com/design/5E92KoGD2BLyUGJTBIwuGF/AI-Fitness---Health-App-UI-Kit-100--Free--Personalized-AI-Powered-Fitness-and-Wellness-Journey-with---Community-?node-id=51-1670&p=f&t=vTe0xpI07mMDJdBi-0
+2. https://www.figma.com/design/6AvfcFHBs2Tab60HFgqsxQ/100-card-design-templates-UI-kit--Community-?node-id=406-1233&p=f&t=CKNryrOPgBKBIIiK-0

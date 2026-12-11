@@ -1,0 +1,21 @@
+{
+  "calendarSources": [
+    {
+      "type": "local",
+      "color": "#7cb9e8",
+      "directory": "02 Дополнительно/Системное/Calendar/Английский"
+    },
+    {
+      "type": "local",
+      "color": "#f0d58c",
+      "directory": "02 Дополнительно/Системное/Calendar/Дела"
+    }
+  ],
+  "defaultCalendar": 0,
+  "firstDay": 1,
+  "initialView": {
+    "desktop": "timeGridWeek",
+    "mobile": "timeGrid3Days"
+  },
+  "timeFormat24h": true
+}
